@@ -12,6 +12,8 @@ mostly heads-down on intent-based protocols, erc-4626 vaults, and a few DAO expe
 
 ### stack
 
+<div align="center">
+
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
 ![Foundry](https://img.shields.io/badge/Foundry-FF6B35?style=flat-square&logo=ethereum&logoColor=white)
 ![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=flat-square&logo=ethereum&logoColor=black)
@@ -27,6 +29,8 @@ mostly heads-down on intent-based protocols, erc-4626 vaults, and a few DAO expe
 ![viem](https://img.shields.io/badge/viem-FFD22F?style=flat-square&logo=ethereum&logoColor=black)
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![WalletConnect](https://img.shields.io/badge/WalletConnect-3B99FC?style=flat-square&logo=walletconnect&logoColor=white)
+
+</div>
 
 standards i actually use: `ERC-20`, `ERC-721`, `ERC-1155`, `ERC-4626`, `ERC-4337`, `EIP-712`, `ERC-1271`, `ERC-20 Votes`, `UUPS Proxies`
 
@@ -111,11 +115,6 @@ pulls from defillama, coingecko, dune, explorers, and builds a reproducible dili
 
 ---
 
-### stats
+### top languages
 
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=sp0oby&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sp0oby&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
-
-</div>
+`TypeScript` · `Solidity` · `JavaScript` · `Python` · `HTML`
