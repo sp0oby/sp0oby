@@ -6,7 +6,7 @@ solidity, dapps, zk, and autonomous agents.
 
 </div>
 
-mostly heads-down on intent-based protocols, erc-4626 vaults, and a few DAO experiments. everything here is open source.
+mostly heads-down on intent-based protocols, erc-4626 vaults, and a few defi experiments. everything here is open source.
 
 ---
 
