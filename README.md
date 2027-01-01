@@ -1,41 +1,18 @@
 <div align="center">
 
-# sp0oby
+<h1>sp0oby</h1>
 
-blood, solidity, uniswap v4 hooks, and autonomous agents.
+<a href="https://github.com/sp0oby"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2600&pause=1000&color=FF4D8D&center=true&vCenter=true&width=760&height=40&lines=blood%2C+solidity%2C+uniswap+v4+hooks%2C+and+autonomous+agents;web3+tooling+for+the+blood+language;a+market+for+the+spread+on+robinhood+chain;a+doodle+short+a+day%2C+made+by+a+crew+of+agents" alt="blood, solidity, uniswap v4 hooks, and autonomous agents." /></a>
+
+<br />
+
+[![squiggle sim](https://img.shields.io/badge/squiggle%20sim-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@SquiggleSim)
+[![squigglesim.xyz](https://img.shields.io/badge/squigglesim.xyz-FFD23F?style=for-the-badge&logoColor=black)](https://www.squigglesim.xyz)
+[![urufu labs](https://img.shields.io/badge/urufu%20labs-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/urugemu)
 
 </div>
 
 right now: web3 tooling for the blood language, woolfi (a uniswap v4 hook and spread market on robinhood chain), and squiggle sim studio, a crew of claude agents that ships a doodle short a day. older intent and erc-4626 vault work is further down. everything here is public.
-
----
-
-### stack
-
-<div align="center">
-
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
-![Foundry](https://img.shields.io/badge/Foundry-FF6B35?style=flat-square&logo=ethereum&logoColor=white)
-![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=flat-square&logo=ethereum&logoColor=black)
-![Uniswap v4](https://img.shields.io/badge/Uniswap%20v4-FF007A?style=flat-square&logo=uniswap&logoColor=white)
-![OpenZeppelin](https://img.shields.io/badge/OpenZeppelin-4E5EE4?style=flat-square&logo=openzeppelin&logoColor=white)
-![The Graph](https://img.shields.io/badge/The%20Graph-6F4CFF?style=flat-square&logo=thegraph&logoColor=white)
-![Chainlink](https://img.shields.io/badge/Chainlink-375BD2?style=flat-square&logo=chainlink&logoColor=white)
-![IPFS](https://img.shields.io/badge/IPFS-65C2CB?style=flat-square&logo=ipfs&logoColor=white)
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![wagmi](https://img.shields.io/badge/wagmi-1C1B1B?style=flat-square&logo=ethereum&logoColor=white)
-![viem](https://img.shields.io/badge/viem-FFD22F?style=flat-square&logo=ethereum&logoColor=black)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![WalletConnect](https://img.shields.io/badge/WalletConnect-3B99FC?style=flat-square&logo=walletconnect&logoColor=white)
-![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white)
-![Blood](https://img.shields.io/badge/Blood-8A0303?style=flat-square)
-
-</div>
-
-standards i actually use: `ERC-20`, `ERC-721`, `ERC-1155`, `ERC-4626`, `ERC-4337`, `EIP-712`, `ERC-1271`, `ERC-20 Votes`, `UUPS Proxies`, `Uniswap v4 Hooks`, `EIP-6963`
 
 ---
 
@@ -45,25 +22,31 @@ standards i actually use: `ERC-20`, `ERC-721`, `ERC-1155`, `ERC-4626`, `ERC-4337
 <tr>
 <td width="50%" valign="top">
 
-#### [BLOOD3](https://github.com/sp0oby/BLOOD3)
-web3, but blood. typed contracts from an abi, browser wallets, batched reads, and every tx rehearsed against the chain before the wallet opens.
+<a href="https://github.com/sp0oby/woolfi"><img src="assets/woolfi.jpg" width="100%" alt="woolfi: a market for the spread" /></a>
 
-`blood` `wasm` `eip-6963`
+#### [woolfi](https://github.com/sp0oby/woolfi) ![pre-launch](https://img.shields.io/badge/pre--launch-f0b552?style=flat-square)
+a market for the spread on robinhood chain. a uniswap v4 hook that turns a pool into a continuously-rebalancing pair-trade vehicle, plus an 18-pool market of stock tokens, weth and usdg. also at [urufu-labs/woolfi](https://github.com/urufu-labs/woolfi).
+
+`uniswap-v4` `hooks` `robinhood-chain`
 
 </td>
 <td width="50%" valign="top">
 
-#### [BLOODLIPS](https://github.com/sp0oby/BLOODLIPS)
-hashlips, but in blood. layered pngs in, nft collection out: images, erc-721 metadata, a rarity table and a provenance hash.
+<a href="https://www.youtube.com/@SquiggleSim"><img src="assets/squiggle-sim.png" width="100%" alt="squiggle sim: a new what if every day" /></a>
 
-`blood` `nft` `generative-art`
+#### [squiggle-sim-studio](https://github.com/sp0oby/squiggle-sim-studio) ![daily](https://img.shields.io/badge/posting%20daily-2ea44f?style=flat-square)
+the ai studio behind squiggle sim. one doodle "what if...?" short a day, made, checked and posted by a team of claude agents. [watch it](https://www.youtube.com/@SquiggleSim).
+
+`ai-agents` `python` `youtube`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### [BLOODMINT](https://github.com/sp0oby/BLOODMINT)
+<a href="https://github.com/sp0oby/BLOODMINT"><img src="assets/bloodmint.png" width="100%" alt="the BloodMint page: art as an uncut sheet next to the mint panel" /></a>
+
+#### [BLOODMINT](https://github.com/sp0oby/BLOODMINT) ![v0.2.0](https://img.shields.io/badge/v0.2.0-8A0303?style=flat-square)
 an nft mint page you fork and make yours. the whole page is written in blood and compiles to a 280 kb wasm file. no html, css, js or npm.
 
 `blood` `nft` `mint-page`
@@ -71,36 +54,40 @@ an nft mint page you fork and make yours. the whole page is written in blood and
 </td>
 <td width="50%" valign="top">
 
-#### [woolfi](https://github.com/sp0oby/woolfi)
-a uniswap v4 hook that turns a pool into a continuously-rebalancing pair-trade vehicle. every swap is priced against oracle fair value, so you trade the spread.
+<a href="https://github.com/sp0oby/BLOODLIPS"><img src="assets/bloodlips.png" width="100%" alt="18 tokens generated by BloodLips from the test layers" /></a>
 
-`uniswap-v4` `hooks` `solidity`
+#### [BLOODLIPS](https://github.com/sp0oby/BLOODLIPS) ![v0.1.0](https://img.shields.io/badge/v0.1.0-8A0303?style=flat-square)
+hashlips, but in blood. layered pngs in, nft collection out: images, erc-721 metadata, a rarity table and a provenance hash.
+
+`blood` `nft` `generative-art`
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
-#### [urufu-labs/woolfi](https://github.com/urufu-labs/woolfi)
-woolfi's home at urufu labs: a market for the spread on robinhood chain. the v4 hook plus an 18-pool market of stock tokens, weth and usdg. pre-launch, unaudited.
+#### [BLOOD3](https://github.com/sp0oby/BLOOD3) ![v0.1.0](https://img.shields.io/badge/v0.1.0-8A0303?style=flat-square)
+web3, but blood. typed contracts from an abi, browser wallets, batched reads, and every tx rehearsed against the chain before the wallet opens. a whole dapp page looks like this:
 
-`robinhood-chain` `defi` `urufu-labs`
+```rust
+fn view(mut p: Shop, mut link: blood3.Link) -> html.Html {
+    let price = if link.get(SHOP.price()) is .Some(wei) {
+        blood3.format_ether(wei)
+    } else { "..." }
+    html"<p>$price ETH</p><button data-on='buy'>Buy</button><p>${link.why()}</p>"
+}
+```
 
-</td>
-<td width="50%" valign="top">
-
-#### [squiggle-sim-studio](https://github.com/sp0oby/squiggle-sim-studio)
-the ai studio behind [squiggle sim](https://www.youtube.com/@SquiggleSim). one doodle "what if...?" short a day, made, checked and posted by a team of claude agents.
-
-`ai-agents` `python` `youtube`
+`blood` `wasm` `eip-6963`
 
 </td>
 </tr>
 </table>
 
----
+<details>
+<summary><b>earlier work</b>: intents, erc-4626 vaults, rwa, agent tooling</summary>
 
-### earlier work
+<br />
 
 - [intent-layer-protocol](https://github.com/sp0oby/intent-layer-protocol): cross-chain p2p swaps. sign once on eth, anyone can fill it on base (or vice versa). atomic settlement, no bridges.
 - [intent-auction](https://github.com/sp0oby/intent-auction): solver marketplace. solvers bid onchain for signed intents, atomic settlement, no griefing. live on sepolia: [try it](https://intent-auction.vercel.app).
@@ -111,8 +98,33 @@ the ai studio behind [squiggle sim](https://www.youtube.com/@SquiggleSim). one d
 - [zkShare](https://github.com/sp0oby/zkShare): privacy api for AI agents. encrypt the source, expose only verifiable yes/no answers. ships as an mcp server.
 - [dyor-cli](https://github.com/sp0oby/dyor-cli): pulls from defillama, coingecko, dune, explorers, and builds a reproducible diligence doc.
 
+</details>
+
 ---
 
-### top languages
+### stack
 
-`TypeScript` · `Solidity` · `Blood` · `JavaScript` · `Python` · `HTML`
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=solidity,ts,js,py,react,nextjs,tailwind,wasm,nodejs,vercel,git&theme=dark" alt="solidity, typescript, javascript, python, react, next.js, tailwind, webassembly, node.js, vercel, git" />
+
+<br /><br />
+
+![Foundry](https://img.shields.io/badge/Foundry-FF6B35?style=flat-square&logo=ethereum&logoColor=white)
+![Uniswap v4](https://img.shields.io/badge/Uniswap%20v4-FF007A?style=flat-square&logo=uniswap&logoColor=white)
+![OpenZeppelin](https://img.shields.io/badge/OpenZeppelin-4E5EE4?style=flat-square&logo=openzeppelin&logoColor=white)
+![wagmi](https://img.shields.io/badge/wagmi-1C1B1B?style=flat-square&logo=ethereum&logoColor=white)
+![viem](https://img.shields.io/badge/viem-FFD22F?style=flat-square&logo=ethereum&logoColor=black)
+![Blood](https://img.shields.io/badge/Blood-8A0303?style=flat-square)
+
+</div>
+
+standards i actually use: `ERC-20`, `ERC-721`, `ERC-1155`, `ERC-4626`, `ERC-4337`, `EIP-712`, `ERC-1271`, `ERC-20 Votes`, `UUPS Proxies`, `Uniswap v4 Hooks`, `EIP-6963`
+
+---
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sp0oby&bg_color=0d1117&color=ff4d8d&line=ff007a&point=ffffff&area=true&area_color=ff007a&hide_border=true&custom_title=commits%2C%20lately" width="100%" alt="sp0oby's contribution graph" />
+
+</div>
