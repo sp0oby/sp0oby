@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:1a0208,45:8A0303,100:FF007A&text=sp0oby&fontColor=ffffff&fontSize=76&fontAlignY=36&animation=fadeIn" width="100%" alt="sp0oby" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:5c0011,50:c2003c,100:ff4d8d&text=sp0oby&fontColor=ffffff&fontSize=76&fontAlignY=36&animation=fadeIn" width="100%" alt="sp0oby" />
 
 <a href="https://github.com/sp0oby"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2600&pause=1000&color=FF4D8D&center=true&vCenter=true&width=760&height=40&lines=blood%2C+solidity%2C+uniswap+v4+hooks%2C+and+autonomous+agents;web3+tooling+for+the+blood+language;a+market+for+the+spread+on+robinhood+chain;a+doodle+short+a+day%2C+made+by+a+crew+of+agents" alt="blood, solidity, uniswap v4 hooks, and autonomous agents." /></a>
 
@@ -127,6 +127,6 @@ standards i actually use: `ERC-20`, `ERC-721`, `ERC-1155`, `ERC-4626`, `ERC-4337
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=sp0oby&bg_color=0d1117&color=ff4d8d&line=ff007a&point=ffffff&area=true&area_color=ff007a&hide_border=true&custom_title=commits%2C%20lately" width="100%" alt="sp0oby's contribution graph" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:1a0208,45:8A0303,100:FF007A&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:5c0011,50:c2003c,100:ff4d8d&section=footer" width="100%" alt="" />
 
 </div>
