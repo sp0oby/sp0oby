@@ -71,7 +71,9 @@ web3, but blood. typed contracts from an abi, browser wallets, batched reads, an
 
 ```rust
 fn view(mut p: Shop, mut link: blood3.Link) -> html.Html {
-    let price = if link.get(SHOP.price()) is .Some(wei) { blood3.format_ether(wei) } else { "..." }
+    let price = if link.get(SHOP.price()) is .Some(wei) {
+        blood3.format_ether(wei)
+    } else { "..." }
     html"<p>$price ETH</p><button data-on='buy'>Buy</button><p>${link.why()}</p>"
 }
 ```
@@ -123,7 +125,7 @@ standards i actually use: `ERC-20`, `ERC-721`, `ERC-1155`, `ERC-4626`, `ERC-4337
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sp0oby&bg_color=0d1117&color=ff4d8d&line=ff007a&point=ffffff&area=true&area_color=8a0303&hide_border=true&custom_title=commits%2C%20lately" width="100%" alt="sp0oby's contribution graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sp0oby&bg_color=0d1117&color=ff4d8d&line=ff007a&point=ffffff&area=true&area_color=ff007a&hide_border=true&custom_title=commits%2C%20lately" width="100%" alt="sp0oby's contribution graph" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:1a0208,45:8A0303,100:FF007A&section=footer" width="100%" alt="" />
 
